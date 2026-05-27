@@ -1,0 +1,136 @@
+{
+  "mod_elements": [
+    {
+      "name": "RecoveryStone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "recovery_stone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/better_recoverycompass/models/block/recovery_stone.json",
+          "src/main/resources/assets/better_recoverycompass/blockstates/recovery_stone.json",
+          "src/main/java/better/recovery_compass/block/entity/RecoveryStoneBlockEntity.java",
+          "src/main/resources/assets/better_recoverycompass/models/item/recovery_stone.json",
+          "src/main/java/better/recovery_compass/block/RecoveryStoneBlock.java",
+          "src/main/resources/data/better_recoverycompass/loot_tables/blocks/recovery_stone.json"
+        ]
+      }
+    },
+    {
+      "name": "Events",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "events",
+      "metadata": {
+        "files": [
+          "src/main/java/better/recovery_compass/Events.java"
+        ]
+      }
+    },
+    {
+      "name": "ConsumeRecoveryCompass",
+      "type": "gamerule",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "consume_recovery_compass",
+      "metadata": {
+        "files": [],
+        "type": "logic"
+      }
+    },
+    {
+      "name": "RecoveryStoneRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "recovery_stone_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/better_recoverycompass/recipes/recovery_stone.json"
+        ]
+      }
+    },
+    {
+      "name": "HasLodestone",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "has_lodestone",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/better_recoverycompass/advancements/has_lodestone.json"
+        ]
+      }
+    },
+    {
+      "name": "HasEchoShard",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "has_echo_shard",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/better_recoverycompass/advancements/has_echo_shard.json"
+        ]
+      }
+    },
+    {
+      "name": "UnlockRecipe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "unlock_recipe",
+      "metadata": {
+        "files": [
+          "src/main/java/better/recovery_compass/procedures/UnlockRecipeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:RecoveryStone"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "gamerule.consumeRecoveryCompass": "Consume Recovery Compass",
+      "block.better_recoverycompass.recovery_stone": "Recovery Stone",
+      "gamerule.consumeRecoveryCompass.description": "Upon dying and having your loot restored to the linked Recovery Stone, destroy the Recovery Compass"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "better_recoverycompass",
+    "modName": "Recovery Compass+",
+    "version": "1.0.0",
+    "description": "Adds a new block that a Recovery Compass can link to for a Keep Inventory simlar effect",
+    "author": "Spiderman318",
+    "websiteURL": "https://mcreator.net",
+    "license": "GNU General Public License version 3 (GPLv3)",
+    "serverSideOnly": false,
+    "modPicture": "logo",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Spiderman31807",
+    "modElementsPackage": "better.recovery_compass"
+  },
+  "mcreatorVersion": 202400340615
+}
